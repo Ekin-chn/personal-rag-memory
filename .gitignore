@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+private/
+data/private/
+screenshots/private/
+ragflow_payload.jsonl
+
